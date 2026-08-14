@@ -2,4 +2,6 @@
 	(version 7)
 	(lib (name "RP2040_Footprints") (type "KiCad") (uri "${KIPRJMOD}/RP2040_Footprints.pretty") (options "") (descr ""))
 	(lib (name "RP2040 Reciver_Footprints") (type "KiCad") (uri "${KIPRJMOD}/RP2040 Reciver_Footprints.pretty") (options "") (descr ""))
+	(lib (name "RP2040 Reciver_Footprints") (type "KiCad") (uri "${KIPRJMOD}/RP2040 Reciver_Footprints.pretty") (options "") (descr ""))
+	(lib (name "RP2040 Reciver_Footprints") (type "KiCad") (uri "${KIPRJMOD}/RP2040 Reciver_Footprints.pretty") (options "") (descr ""))
 )

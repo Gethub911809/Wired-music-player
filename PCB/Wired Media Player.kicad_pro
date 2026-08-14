@@ -632,13 +632,17 @@
         "uuid": "cba969f6-a586-4980-8673-0215405c141f"
       }
     ],
-    "used_designators": "",
+    "used_designators": "Card1-2,U2,R8-11",
     "variants": []
   },
   "sheets": [
     [
       "cba969f6-a586-4980-8673-0215405c141f",
       "Wired Media Player"
+    ],
+    [
+      "4f376c31-3d99-4799-b0fd-218863a3b332",
+      "micro-sd-card-moduel"
     ]
   ],
   "text_variables": {},

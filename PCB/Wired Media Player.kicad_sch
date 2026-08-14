@@ -11383,6 +11383,112 @@
 			)
 		)
 	)
+	(sheet
+		(at 48.26 166.37)
+		(size 12.7 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4f376c31-3d99-4799-b0fd-218863a3b332")
+		(property "Sheetname" "micro-sd-card-moduel"
+			(at 48.26 165.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "micro-sd-card-moduel.kicad_sch"
+			(at 48.26 184.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3.3V IN" input
+			(at 48.26 179.07 180)
+			(uuid "e01ed435-9aa0-49fe-a26c-eb10fb15b81f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CS" input
+			(at 48.26 168.91 180)
+			(uuid "f77197b0-96c7-4e2e-9358-d9c78cdcc00e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 48.26 181.61 180)
+			(uuid "1ff1eae7-d875-4a01-b3f2-9b7bbf14099a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO" input
+			(at 48.26 176.53 180)
+			(uuid "cfd0b12a-f745-4c56-b654-28e6ea931bf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI" input
+			(at 48.26 173.99 180)
+			(uuid "1e5c4e61-4c87-4049-877f-dfcccb12f915")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" input
+			(at 48.26 171.45 180)
+			(uuid "d3ecdfc3-142a-4d49-8db8-13f05b674362")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Wired Media Player"
+				(path "/cba969f6-a586-4980-8673-0215405c141f"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
