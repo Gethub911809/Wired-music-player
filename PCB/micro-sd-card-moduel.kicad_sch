@@ -1991,7 +1991,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 57.912 90)
 			(hide yes)
 			(show_name no)
@@ -2070,7 +2070,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 65.532 90)
 			(hide yes)
 			(show_name no)
@@ -2149,7 +2149,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 104.14 55.372 90)
 			(hide yes)
 			(show_name no)
@@ -2228,7 +2228,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 104.14 62.992 90)
 			(hide yes)
 			(show_name no)

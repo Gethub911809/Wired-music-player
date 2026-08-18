@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"10-04022015-103956";"";
+"REFERENCE";"EC11E15244G1";"";
+"TraceParts.PartTitle";"Alps Alpine 15 Pulse Incremental Mechanical Rotary Encoder with a 6 mm Flat Shaft (Not Indexed), Through Hole";"";
+"TraceParts.InstanceId";"10-04022015-1039563SSPL8GEMA9F2DZNQMAS978X8";"";
+"SUPPLIER";"ALPS";"";
+"DESIGN";"Alps Alpine 15 Pulse Incremental Mechanical Rotary Encoder with a 6 mm Flat Shaft (Not Indexed), Through Hole";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.6";"";
