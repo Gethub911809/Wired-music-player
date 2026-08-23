@@ -13472,7 +13472,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "1uF"
 			(at 337.1851 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -13484,7 +13484,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
 			(at 337.82 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -17075,7 +17075,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "10uF"
 			(at 162.56 219.0751 0)
 			(hide yes)
 			(show_name no)
@@ -17087,7 +17087,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-12_Kemet-T_HandSolder"
 			(at 158.75 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -17733,7 +17733,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "1uF"
 			(at 290.1951 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -17745,7 +17745,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
 			(at 290.83 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -18399,7 +18399,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "1uF"
 			(at 344.17 179.7049 0)
 			(hide yes)
 			(show_name no)
@@ -18411,7 +18411,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
 			(at 340.36 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -20182,7 +20182,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "10uF"
 			(at 92.71 248.2851 0)
 			(hide yes)
 			(show_name no)
@@ -20194,7 +20194,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-12_Kemet-T_HandSolder"
 			(at 96.52 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -20354,7 +20354,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "10uF"
 			(at 167.64 238.1251 0)
 			(hide yes)
 			(show_name no)
@@ -20366,7 +20366,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-12_Kemet-T_HandSolder"
 			(at 163.83 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -20448,7 +20448,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "1uF"
 			(at 290.1951 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -20460,7 +20460,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
 			(at 290.83 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -22108,7 +22108,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C_Polarized_US"
+		(property "Value" "10uF"
 			(at 92.71 239.3949 0)
 			(hide yes)
 			(show_name no)
@@ -22120,7 +22120,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-12_Kemet-T_HandSolder"
 			(at 96.52 238.76 0)
 			(hide yes)
 			(show_name no)

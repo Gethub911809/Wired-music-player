@@ -53,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_00000000_8a000025",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -121,6 +121,18 @@
     "files": [
       {
         "name": "Wired Media Player.kicad_pcb",
+        "open": true,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": -9,
+          "pos_y": -9,
+          "size_x": 1938,
+          "size_y": 1098
+        }
+      },
+      {
+        "name": "Wired Media Player.kicad_sch",
         "open": true,
         "window": {
           "display": 0,
