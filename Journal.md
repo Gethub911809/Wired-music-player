@@ -1,4 +1,18 @@
 # Journal
+
+## **Fixing the top of the case** 0.5h
+
+When I was looking at the case again I realized that the top of the case would be impossible to assemble as the usb-c, mic jack, and rotary encoder would not fit. To fix this I altered the design to include a removable that I will be able to either leave snug fit or glue/tape in place. (The different colors indicate the different peices that will be printable by themselfs)
+
+***Original Before today***<br>
+![alt text](Journal_Pictures\image-9.png)
+
+***After Fixing***<br>
+![alt text](Journal_Pictures\image-10.png)
+
+Aug 24, 2026, 8:55 PM
+
+# Journals From Machondo Hack Club (Was not able to Ship in that YSWS)
 ## **Starting on case and uploading project to GitHub with git history** 1.5h
 Today I started working on a case in onshape and adding the git file that I already had from using git gui throughout the project. One may think that the Github would be the easy thing to do, "just upload the file", But idk why it took me so long, but it did. I spent prob 30 minutes uploading the Git, project, and Onshape files to Github. The other hour was spent re-learning how to use the "create part in context" tool in Onshape to create the case for the PCB.
 
