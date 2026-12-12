@@ -120,8 +120,8 @@
   "project": {
     "files": [
       {
-        "name": "Wired Media Player.kicad_pcb",
-        "open": true,
+        "name": "Wired Media Player.kicad_sch",
+        "open": false,
         "window": {
           "display": 0,
           "maximized": true,
@@ -132,8 +132,8 @@
         }
       },
       {
-        "name": "Wired Media Player.kicad_sch",
-        "open": true,
+        "name": "Wired Media Player.kicad_pro",
+        "open": false,
         "window": {
           "display": 0,
           "maximized": true,
