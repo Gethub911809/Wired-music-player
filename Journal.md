@@ -8,7 +8,7 @@ When I was looking at the case again I realized that the top of the case would b
 ![alt text](/Journal_Pictures/image-9.png)
 
 ***After Fixing***<br>
-![alt text](/Journal_Pictures\image-10.png)
+![alt text](/Journal_Pictures/image-10.png)
 
 Aug 24, 2026, 8:55 PM
 
@@ -16,7 +16,7 @@ Aug 24, 2026, 8:55 PM
 ## **Starting on case and uploading project to GitHub with git history** 1.5h
 Today I started working on a case in onshape and adding the git file that I already had from using git gui throughout the project. One may think that the Github would be the easy thing to do, "just upload the file", But idk why it took me so long, but it did. I spent prob 30 minutes uploading the Git, project, and Onshape files to Github. The other hour was spent re-learning how to use the "create part in context" tool in Onshape to create the case for the PCB.
 
-![alt text](/Journal_Pictures\image-8.png)
+![alt text](/Journal_Pictures/image-8.png)
 
 Aug 22, 2026, 8:51 PM
 
@@ -27,23 +27,23 @@ Edit: The next day I worked a bit more and I talked with some people from custom
 
 PS: sorry for the long essay reported I hope you get a laugh out of my frustration in return for the long read.
 
-![alt text](/Journal_Pictures\image-7.png)
+![alt text](/Journal_Pictures/image-7.png)
 
 Aug 19, 2026, 8:17 PM
 
 ## **Adding clearly readable silkscreen and the capacitor incident** 3h
 Today I worked for about 45 minutes fixing the silk screen so when assembling the board I will be able to see what goes where and eventually I finished. I started moving to purchase the parts and I found that the capacitors I planed on using where discontinued. This forced me to adapt my design to use much larger polarized capacitor footprints causing me to need to reorganize and route the board. I finished this after 2 and a half ish hours and I think tomorrow I can order the pcb and parts.
 
-![alt text](/Journal_Pictures\image-5.png)
-![alt text](/Journal_Pictures\image-6.png)
+![alt text](/Journal_Pictures/image-5.png)
+![alt text](/Journal_Pictures/image-6.png)
 
 Aug 18, 2026, 10:43 PM
 
 ## **PCB DESIGN TIME!!!!** 3h
 Today I spent a long time on the pcb design for this project going from practically nothing to almost done with the layout. Some issues I came across were the orientation of some parts as one side needed space for things like capacitors and the other side was filled with GPIO inputs. I decided to move the whole part over so then I can have space on both sides. Other than that, the only other issue was there was lots of congestion in some areas, but that is bound to happen when trying to fit many parts in a small area.
 
-![alt text](/Journal_Pictures\image-3.png)
-![alt text](/Journal_Pictures\image-4.png)
+![alt text](/Journal_Pictures/image-3.png)
+![alt text](/Journal_Pictures/image-4.png)
 
 Aug 17, 2026, 9:23 PM
 
@@ -52,14 +52,14 @@ I researched a variety of screens and I ended up landing on the "2.0" 320x240 Co
 
 The program is called easyeda2kicad https://github.com/enduity/easyeda2kicad
 
-![alt text](/Journal_Pictures\image-1.png)
-![alt text](/Journal_Pictures\image-2.png)
+![alt text](/Journal_Pictures/image-1.png)
+![alt text](/Journal_Pictures/image-2.png)
 
 Aug 16, 2026, 9:49 PM
 
 ## **Researching adding parts to take digital signals to audio and powering** 4h
 From my flight computer project, I had used a rp2040 chip as the brain of the project. I, temporarily, permanently borrowed this design and altered it so then the circuit can be powered with batteries. I added an DAC to convert the digital signal from the rp2040 to a analog signal for the headphones, an amp to boost the current for the headphones, micro sd card holder/adapter, a rotary encoder with a button to control which song is playing, an LED to tell me when the board is on, and a bunch of test point for troubleshooting.
 
-![alt text](/Journal_Pictures\image.png)
+![alt text](/Journal_Pictures/image.png)
 
 Aug 16, 2026, 11:56 AM
